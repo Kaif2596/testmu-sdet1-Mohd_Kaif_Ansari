@@ -1,0 +1,25 @@
+# ============================================================
+#  Python Dependencies
+#  Install with: pip install -r requirements.txt
+#  Then run:     playwright install chromium
+# ============================================================
+
+# Browser automation (no C++ build needed — has prebuilt wheels)
+playwright==1.61.0
+
+# Test runner
+pytest==9.1.1
+pytest-html==4.2.0           # HTML test reports
+pytest-playwright==0.8.0     # Playwright plugin for pytest
+
+# Google Gemini AI (Task 3 - Failure Explainer)
+google-genai>=1.0.0
+
+# Environment variable loading
+python-dotenv==1.2.2
+
+# HTTP client for API tests (Task 2 - REST API module)
+requests==2.32.3
+
+# JSON schema validation for API tests
+jsonschema==4.23.0

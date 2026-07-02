@@ -1,0 +1,36 @@
+# ========================
+#  Git Ignore Rules
+# ========================
+
+# Secret keys — NEVER push this
+.env
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Pytest cache
+.pytest_cache/
+.cache/
+
+# Test reports (generated locally)
+reports/*.html
+reports/*.json
+reports/screenshots/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+
+# OS files
+.DS_Store
+Thumbs.db
